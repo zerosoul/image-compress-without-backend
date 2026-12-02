@@ -6,6 +6,7 @@ import ImageInfo from '../assets/img/info.svg';
 import ImageClose from '../assets/img/close.svg';
 import ImageReward from '../assets/img/reward.jpg';
 import { AniSlideLeft } from './animates';
+import DongDongPark from './DongDongPark';
 const InfoButton = styled.button`
   background-size: 1rem 1rem;
   background-position: center;
@@ -79,6 +80,10 @@ const StyledModal = styled.section`
       margin-right: 0.4rem;
     }
   }
+  .ddp {
+    justify-content: flex-start;
+    margin-bottom: 0.8rem;
+  }
   .copyright {
     font-size: 0.5rem;
     a {
@@ -111,6 +116,7 @@ const Modal = ({ visible = false }) => (
         Fork
       </GitHubButton>
     </div>
+    <DongDongPark lang="zh" className="ddp" />
     <div className="reward" title="如果有帮助到您，欢迎打赏~">
       <img src={ImageReward} alt="reward" title="如果有帮助到您，欢迎打赏~" />
     </div>
